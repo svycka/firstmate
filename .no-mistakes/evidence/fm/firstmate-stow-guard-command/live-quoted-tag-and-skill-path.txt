@@ -1,0 +1,10 @@
+Session 2 (real Claude Code 2.1.332 TUI): prompt typed that only quotes the command tag. Entries written:
+{"type":"user","timestamp":"2026-11-27T16:57:57.033Z","isMeta":null,"content":"Why did <command-name>/stow</command-name> run twice? Reply in one short sentence and do not use any tools or skills."}
+{"type":"user","timestamp":"2026-11-27T16:57:59.500Z","isMeta":true,"content":"Stop hook feedback:\nfm-stow-guard: the last /stow is older than 24h. Run the /stow skill now (full pass), then continue the turn you were in."}
+Seeded stale state: {"last_stow":1795625849,"asked":0,"fired":{}}
+Live Stop hook (target script) at the end of that turn: blocked with the age ask on screen; state left: last_stow unchanged, asked set:
+  {"last_stow":1795625849,"asked":1795798679,"fired":{}}
+
+Claude then ran the Skill tool for stow (timestamp 2026-11-27T16:58:01.465Z = 1795798681). Replaying a later Stop on that real transcript:
+--- base-a5225cfa (exit 0) stdout: <empty>; state: {"last_stow":1795798681,"asked":0,"fired":{}}; last_stow==Skill ts: true
+--- target-dc8998b9 (exit 0) stdout: <empty>; state: {"last_stow":1795798681,"asked":0,"fired":{}}; last_stow==Skill ts: true

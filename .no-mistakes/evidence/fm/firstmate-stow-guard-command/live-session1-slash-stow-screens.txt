@@ -1,0 +1,40 @@
+# Live session 1: real Claude Code 2.1.332 TUI, /stow typed at the prompt, stow guard opted in with a stale 48h clock
+
+## Prompt with /stow typed (autocomplete shows the stow skill)
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Haiku 5.5
+ ▝▝   ▝▝   <lab-checkout>
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ /stow
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ❯ /stow                       Sweep the current conversation for durable knowledge - user preferences, project facts, operational gotchas, standing
+                                decisions, and unfinished next steps - and file each through explicit instructions, existing local conventions, or the privat…
+    /steward                    Watch your open pull request in this session and fix what comes up
+
+## 25s after the turn's Stop hook ran: no fm-stow-guard ask, turn ended
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Haiku 5.5
+ ▝▝   ▝▝   <lab-checkout>
+
+❯ /stow
+
+⏺ Nothing from this conversation needed filing, so I wrote nothing.
+
+  The conversation contains only the /stow invocation. It has no user preferences, project facts, gotchas, standing decisions, or open next steps to capture.
+
+  - AGENTS.md (project memory file): considered, unchanged. It already describes the checkout as a disposable lab fixture, and nothing in this session changes
+    that.
+  - .stow-notes.md: not created, since there was nothing to put in it.
+  - .gitignore: not touched.
+
+  The working tree has an unrelated pre-existing modification to .claude/settings.json. I didn't touch it and didn't stow anything about it.
+
+  The session is safe to end. There is no durable knowledge from this chat that exists only in the chat, so there is no resume pointer to give.
+
+✻ Cogitated for 4s · done 6:46 PM
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ don't ask on (shift+tab to cycle) · ← 3 agents

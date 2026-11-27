@@ -1,0 +1,21 @@
+Real transcript: Claude Code 2.1.332 interactive TUI session, /stow typed at the prompt. The /stow command entry it wrote:
+{"type":"user","timestamp":"2026-11-27T16:46:52.299Z","isMeta":null,"isCompactSummary":null,"message":{"role":"user","content":"<command-message>stow</command-message>\n<command-name>/stow</command-name>"}}
+Skill tool_use entries in the same transcript: 0
+Seeded stale state (48h before the session): {"last_stow":1795625192,"asked":0,"fired":{}}; replay clock FM_STOW_GUARD_NOW=1795798017 (1s after the turn ended)
+
+Live run (real Claude Code Stop hook firing the target script at turn end) left: {"last_stow":1795798012,"asked":0,"fired":{}}
+
+Replay of the same Stop payload shape on the same real transcript:
+--- base-a5225cfa (exit 0)
+hook stdout: {"decision":"block","reason":"fm-stow-guard: the last /stow is older than 24h. Run the /stow skill now (full pass), then continue the turn you were in."}
+state after: {"last_stow":1795625192,"asked":1795798017,"fired":{}}
+--- target-dc8998b9 (exit 0)
+hook stdout: <empty>
+state after: {"last_stow":1795798012,"asked":0,"fired":{}}
+
+Token line unchanged: target script, same real transcript, FM_STOW_CONTEXT_TOKENS=1000 (below this session's context size):
+--- target-token-line (exit 0)
+hook stdout: {"decision":"block","reason":"fm-stow-guard: context is 45783 tokens, near auto-compaction. Run the /stow skill now (full pass), then continue the turn you were in."}
+state after: {"last_stow":1795798012,"asked":1795798017,"fired":{"31e56e57-0e43-4f66-988b-b00109a3741b":true}}
+
+Epoch check: 2026-11-27T16:46:52.299Z (the /stow command entry timestamp) = 1795798012, which is the last_stow the live hook and the target replay recorded.
